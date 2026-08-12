@@ -13,7 +13,7 @@
       borderWidth: '2px',
       headText: 'Table of contents',
       headLinkText: ['show', 'close'],
-      opened: false,
+      opened: true,
       target: 'body',
       smooth: true
     }, options);
